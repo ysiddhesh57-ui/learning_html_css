@@ -1,0 +1,27 @@
+h3 {
+    color: aliceblue;
+    background-color: aqua;
+}
+
+.heading1 {
+    color: blue;
+    background-color: black;
+    font-size: medium;
+}
+
+.heading2 {
+    color: cadetblue;
+    background-color: red;
+    font-size: small;
+}
+
+.heading3 {
+    color: black;
+    background-color: saddlebrown;
+    font-size: medium;
+}
+
+#heading_1 {
+    font-size: 60px;
+    color: blue;
+}
