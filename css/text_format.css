@@ -1,0 +1,56 @@
+.t_transform_uppercase {
+    text-transform: uppercase;
+}
+
+.t_transform_lowercase {
+    text-transform: lowercase;
+}
+
+.t_transform_capatilize {
+    text-transform: capitalize;
+}
+
+.t_centre {
+    text-align: center;
+}
+
+.t_left {
+    text-align: left;
+}
+
+.text_decor_over {
+    text-decoration: underline;
+}
+.text_decor_under {
+    text-decoration: underline;
+}
+.text_decor_linethrough {
+    text-decoration: line-through;
+}
+
+.text_decor_all {
+    text-decoration: overline underline line-through;
+}
+
+.t_indend {
+    text-indent: 50px;
+}
+
+.t_letter_space {
+    letter-spacing: 2px;
+}
+.t_word_space {
+    word-spacing: 10px;
+}
+.t_line_hight {
+    line-height: 20px;
+}
+
+.t_shadow1 {
+    color: greenyellow;
+    text-shadow: 4px 6px 10px black;
+    font-size: 80px;
+}
+.t_shadow2 {
+    box-shadow: 6px 8px 10px blue;
+}
